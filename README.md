@@ -79,3 +79,7 @@ The voice-over script is in `Commercial/voiceover.md`, with a plain-text copy in
 ## Credits
 
 Built by team WYDUP at the Eastwood Montreux Hackathon 2026. Event details come from the organisers' public listings, including the Ville de Vevey, Montreux Noël and the Château de Chillon.
+
+## Licence
+
+All rights reserved. You're welcome to look and to try the app, but you may not copy, reuse or adapt the code, the designs, the mascots, the name or the idea without our written permission. See [LICENSE](LICENSE).
