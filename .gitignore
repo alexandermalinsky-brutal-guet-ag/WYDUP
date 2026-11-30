@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Commercial media: render the videos yourself with Commercial/render.sh
+Commercial/*.mp4
+Commercial/*.mov
+Commercial/*.wav
+Commercial/*.ogg
+Commercial/Premier Pro/
